@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHub Store - Premium Electronics & Gadgets</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="top-bar">
+            <p>🚚 Free Shipping on orders over $50 | 🔒 Secure Checkout</p>
+        </div>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="logo">
+                    <i class="fas fa-shop"></i>
+                    <span>TechHub</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="#deals">Deals</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search products...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <a href="#" class="icon-link"><i class="fas fa-user"></i></a>
+                    <a href="cart.html" class="icon-link cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to TechHub</h1>
+            <p>Discover the Latest In Electronics & Gadgets</p>
+            <div class="hero-buttons">
+                <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                <a href="#featured" class="btn btn-secondary">View Featured</a>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2>Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-laptop"></i></div>
+                    <h3>Laptops</h3>
+                    <p>2,341 Products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Smartphones</h3>
+                    <p>5,234 Products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-headphones"></i></div>
+                    <h3>Audio</h3>
+                    <p>1,432 Products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-tablet-alt"></i></div>
+                    <h3>Tablets</h3>
+                    <p>892 Products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-camera"></i></div>
+                    <h3>Cameras</h3>
+                    <p>654 Products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-gamepad"></i></div>
+                    <h3>Gaming</h3>
+                    <p>1,723 Products</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="featured" class="featured-products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Products</h2>
+                <a href="shop.html" class="view-all">View All →</a>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=300&h=300&fit=crop" alt="Laptop Pro 15">
+                        <span class="badge">-15%</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Laptop Pro 15"</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(2.4k)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$899</span>
+                            <span class="original-price">$1,059</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('Laptop Pro 15', 899)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1592286927505-1def25115558?w=300&h=300&fit=crop" alt="Smartphone X">
+                        <span class="badge">New</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Smartphone X</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(3.1k)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$799</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('Smartphone X', 799)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=300&fit=crop" alt="Wireless Headphones Pro">
+                        <span class="badge">-20%</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Wireless Headphones Pro</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(1.8k)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$349</span>
+                            <span class="original-price">$439</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('Wireless Headphones Pro', 349)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1561318161-7fda883bb738?w=300&h=300&fit=crop" alt="Tablet Ultra 12.9">
+                    </div>
+                    <div class="product-info">
+                        <h3>Tablet Ultra 12.9"</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(956)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$649</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('Tablet Ultra 12.9', 649)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop" alt="Smart Watch Pro">
+                        <span class="badge">Hot</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Smart Watch Pro</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(2.2k)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$299</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('Smart Watch Pro', 299)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1612198188060-7cd2c44b4ef9?w=300&h=300&fit=crop" alt="Camera 4K Pro">
+                        <span class="badge">-10%</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>4K Camera Pro</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(1.3k)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$1,299</span>
+                            <span class="original-price">$1,449</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('4K Camera Pro', 1299)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section id="deals" class="deals">
+        <div class="container">
+            <h2>Limited Time Deals</h2>
+            <div class="deals-grid">
+                <div class="deal-card">
+                    <h3>Flash Sale</h3>
+                    <p>Up to 50% off select items</p>
+                    <p class="countdown">Ends in: <span id="timer1">02:30:45</span></p>
+                </div>
+                <div class="deal-card featured-deal">
+                    <h3>Weekend Exclusive</h3>
+                    <p>Buy 2, Get 1 Free on select products</p>
+                    <p class="countdown">Valid until Sunday</p>
+                </div>
+                <div class="deal-card">
+                    <h3>Bundle Deals</h3>
+                    <p>Save $100+ on electronics bundles</p>
+                    <p class="countdown">Limited Stock</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get exclusive deals, new arrivals, and tech tips delivered to your inbox</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email..." required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About TechHub</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Mission</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com/all_._odia_._dj_._collection" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@Odiadjcollction-x1n" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TechHub Store. All rights reserved.</p>
+                <p>Premium Electronics & Gadgets | Fast Shipping | Secure Checkout</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>       
+</body>
+</html>

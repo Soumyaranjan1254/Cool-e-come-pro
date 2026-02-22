@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - TechHub Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="top-bar">
+            <p>🚚 Free Shipping on orders over $50 | 🔒 Secure Checkout</p>
+        </div>
+        <nav class="navbar">
+            <div class="container nav-container">
+                <div class="logo">
+                    <i class="fas fa-shop"></i>
+                    <span>TechHub</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="index.html#deals">Deals</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <div class="search-bar">
+                        <input type="text" placeholder="Search products...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <a href="#" class="icon-link"><i class="fas fa-user"></i></a>
+                    <a href="cart.html" class="icon-link cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Cart Section -->
+    <div class="container cart-container">
+        <h1 style="margin-bottom: 2rem; font-size: 2rem;">Shopping Cart</h1>
+        
+        <div style="display: grid; grid-template-columns: 1fr 400px; gap: 2rem;">
+            <div>
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Price</th>
+                            <th>Quantity</th>
+                            <th>Total</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Cart items will be loaded here by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="cart-summary">
+                <!-- Summary will be loaded here by JavaScript -->
+            </div>
+        </div>
+
+        <div style="margin-top: 2rem; display: flex; gap: 1rem;">
+            <a href="shop.html" class="btn btn-secondary" style="background: var(--primary-color); border-color: var(--primary-color); color: white;">
+                Continue Shopping
+            </a>
+            <button class="btn btn-primary" onclick="checkout()" style="margin-left: auto;">
+                Proceed to Checkout
+            </button>
+        </div>
+
+        <!-- Recommended Products -->
+        <div style="margin-top: 4rem; padding-top: 2rem; border-top: 2px solid var(--border-color);">
+            <h2 style="margin-bottom: 2rem;">You Might Also Like</h2>
+            <div class="products-grid" style="grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=250&h=250&fit=crop" alt="Screen Protector">
+                    </div>
+                    <div class="product-info">
+                        <h3>Screen Protector Pack (3)</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(234)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$9.99</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('Screen Protector Pack', 9.99)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?w=250&h=250&fit=crop" alt="Phone Case">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Phone Case</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            <span>(567)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$19.99</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('Premium Phone Case', 19.99)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1606841839340-4e2b3434f429?w=250&h=250&fit=crop" alt="Fast Charging USB-C Cable">
+                    </div>
+                    <div class="product-info">
+                        <h3>Fast Charging USB-C Cable</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(892)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$14.99</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('Fast Charging USB-C Cable', 14.99)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=250&h=250&fit=crop" alt="HD Webcam 1080p">
+                    </div>
+                    <div class="product-info">
+                        <h3>HD Webcam 1080p</h3>
+                        <div class="rating">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            <span>(345)</span>
+                        </div>
+                        <div class="price">
+                            <span class="current-price">$59.99</span>
+                        </div>
+                        <button class="btn btn-add-cart" onclick="addToCart('HD Webcam 1080p', 59.99)">
+                            <i class="fas fa-shopping-cart"></i> Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" style="margin-top: 4rem;">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About TechHub</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Mission</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com/all_._odia_._dj_._collection" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@Odiadjcollction-x1n" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TechHub Store. All rights reserved.</p>
+                <p>Premium Electronics & Gadgets | Fast Shipping | Secure Checkout</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
